@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "items": [
     {
       "type": "new_entry",
@@ -10,7 +10,7 @@
         "Star 加速 9.27x"
       ],
       "score": 0.29,
-      "stars": 4656,
+      "stars": 4734,
       "predicted_stars_4w": 74,
       "url": "https://github.com/google-gemini/gemini-api-cli"
     }
