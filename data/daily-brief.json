@@ -1,17 +1,48 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "items": [
+    {
+      "type": "new_entry",
+      "repo": "ivall/xcl",
+      "title": "新发现：ivall/xcl 展现爆发早期信号",
+      "summary": "当前 67 star，预测得分 0.45，预计 4 周内新增 145 star。Star 加速 32.5x，Fork 加速 4.5x。",
+      "evidence": [
+        "Star 加速 32.5x",
+        "Fork 加速 4.5x",
+        "Issue 活跃度上升 10x",
+        "PR 活跃度上升 10x",
+        "4 个因子同时加速"
+      ],
+      "score": 0.45,
+      "stars": 67,
+      "predicted_stars_4w": 145,
+      "url": "https://github.com/ivall/xcl"
+    },
+    {
+      "type": "new_entry",
+      "repo": "readmet3xt-lab/foxhound",
+      "title": "新发现：readmet3xt-lab/foxhound 展现爆发早期信号",
+      "summary": "当前 3.4k star，预测得分 0.31，预计 4 周内新增 67 star。Star 加速 9.33x，Fork 加速 7x。",
+      "evidence": [
+        "Star 加速 9.33x",
+        "Fork 加速 7x"
+      ],
+      "score": 0.31,
+      "stars": 3376,
+      "predicted_stars_4w": 67,
+      "url": "https://github.com/readmet3xt-lab/foxhound"
+    },
     {
       "type": "new_entry",
       "repo": "google-gemini/gemini-api-cli",
       "title": "新发现：google-gemini/gemini-api-cli 展现爆发早期信号",
-      "summary": "当前 4.7k star，预测得分 0.29，预计 4 周内新增 74 star。Star 加速 9.27x。",
+      "summary": "当前 4.8k star，预测得分 0.29，预计 4 周内新增 78 star。Star 加速 9.82x。",
       "evidence": [
-        "Star 加速 9.27x"
+        "Star 加速 9.82x"
       ],
       "score": 0.29,
-      "stars": 4734,
-      "predicted_stars_4w": 74,
+      "stars": 4834,
+      "predicted_stars_4w": 78,
       "url": "https://github.com/google-gemini/gemini-api-cli"
     }
   ]
