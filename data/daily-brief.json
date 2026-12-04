@@ -1,6 +1,22 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
+    {
+      "type": "new_entry",
+      "repo": "gelenmedya/rustyfiles",
+      "title": "新发现：gelenmedya/rustyfiles 展现爆发早期信号",
+      "summary": "当前 3.6k star，预测得分 0.56，预计 4 周内新增 65 star。Star 加速 10x，Issue 活跃度上升 3.2x。",
+      "evidence": [
+        "Star 加速 10x",
+        "Issue 活跃度上升 3.2x",
+        "PR 活跃度上升 10x",
+        "3 个因子同时加速"
+      ],
+      "score": 0.56,
+      "stars": 3599,
+      "predicted_stars_4w": 65,
+      "url": "https://github.com/gelenmedya/rustyfiles"
+    },
     {
       "type": "new_entry",
       "repo": "ivall/xcl",
@@ -22,27 +38,29 @@
       "type": "new_entry",
       "repo": "readmet3xt-lab/foxhound",
       "title": "新发现：readmet3xt-lab/foxhound 展现爆发早期信号",
-      "summary": "当前 3.4k star，预测得分 0.31，预计 4 周内新增 67 star。Star 加速 9.33x，Fork 加速 7x。",
+      "summary": "当前 33 star，预测得分 0.39，预计 4 周内新增 71 star。Star 加速 10x，Fork 加速 7x。",
       "evidence": [
-        "Star 加速 9.33x",
-        "Fork 加速 7x"
+        "Star 加速 10x",
+        "Fork 加速 7x",
+        "PR 活跃度上升 10x",
+        "3 个因子同时加速"
       ],
-      "score": 0.31,
-      "stars": 3376,
-      "predicted_stars_4w": 67,
+      "score": 0.39,
+      "stars": 33,
+      "predicted_stars_4w": 71,
       "url": "https://github.com/readmet3xt-lab/foxhound"
     },
     {
       "type": "new_entry",
       "repo": "google-gemini/gemini-api-cli",
       "title": "新发现：google-gemini/gemini-api-cli 展现爆发早期信号",
-      "summary": "当前 4.8k star，预测得分 0.29，预计 4 周内新增 78 star。Star 加速 9.82x。",
+      "summary": "当前 4.9k star，预测得分 0.29，预计 4 周内新增 79 star。Star 加速 10.09x。",
       "evidence": [
-        "Star 加速 9.82x"
+        "Star 加速 10.09x"
       ],
       "score": 0.29,
-      "stars": 4834,
-      "predicted_stars_4w": 78,
+      "stars": 4893,
+      "predicted_stars_4w": 79,
       "url": "https://github.com/google-gemini/gemini-api-cli"
     }
   ]
