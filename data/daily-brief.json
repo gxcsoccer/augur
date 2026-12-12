@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "items": [
     {
       "type": "new_entry",
@@ -13,7 +13,7 @@
         "3 个因子同时加速"
       ],
       "score": 0.39,
-      "stars": 3373,
+      "stars": 3353,
       "predicted_stars_4w": 71,
       "url": "https://github.com/readmet3xt-lab/foxhound"
     },
@@ -21,28 +21,55 @@
       "type": "new_entry",
       "repo": "zheznanohana/nekodrop",
       "title": "新发现：zheznanohana/nekodrop 展现爆发早期信号",
-      "summary": "当前 3.4k star，预测得分 0.38，预计 4 周内新增 74 star。Star 加速 17x。",
+      "summary": "当前 3.5k star，预测得分 0.38，预计 4 周内新增 74 star。Star 加速 17x。",
       "evidence": [
         "Star 加速 17x"
       ],
       "score": 0.38,
-      "stars": 3356,
+      "stars": 3451,
       "predicted_stars_4w": 74,
       "url": "https://github.com/zheznanohana/nekodrop"
     },
     {
       "type": "new_entry",
+      "repo": "google/anneal",
+      "title": "新发现：google/anneal 展现爆发早期信号",
+      "summary": "当前 4.4k star，预测得分 0.24，预计 4 周内新增 70 star。Star 加速 10x，社交热度 30 分。",
+      "evidence": [
+        "Star 加速 10x",
+        "社交热度 30 分"
+      ],
+      "score": 0.24,
+      "stars": 4411,
+      "predicted_stars_4w": 70,
+      "url": "https://github.com/google/anneal"
+    },
+    {
+      "type": "new_entry",
       "repo": "ibelick/skills",
       "title": "新发现：ibelick/skills 展现爆发早期信号",
-      "summary": "当前 3.0k star，预测得分 0.23，预计 4 周内新增 65 star。Star 加速 3.29x，Fork 加速 10x。",
+      "summary": "当前 3.1k star，预测得分 0.23，预计 4 周内新增 65 star。Star 加速 3.29x，Fork 加速 10x。",
       "evidence": [
         "Star 加速 3.29x",
         "Fork 加速 10x"
       ],
       "score": 0.23,
-      "stars": 3003,
+      "stars": 3061,
       "predicted_stars_4w": 65,
       "url": "https://github.com/ibelick/skills"
+    },
+    {
+      "type": "new_entry",
+      "repo": "xikhar/pixelcore",
+      "title": "新发现：xikhar/pixelcore 展现爆发早期信号",
+      "summary": "当前 2.6k star，预测得分 0.17，预计 4 周内新增 90 star。Star 加速 4.86x。",
+      "evidence": [
+        "Star 加速 4.86x"
+      ],
+      "score": 0.17,
+      "stars": 2624,
+      "predicted_stars_4w": 90,
+      "url": "https://github.com/xikhar/pixelcore"
     }
   ]
 }
