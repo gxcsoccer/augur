@@ -1,57 +1,30 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "items": [
-    {
-      "type": "new_entry",
-      "repo": "zheznanohana/nekodrop",
-      "title": "新发现：zheznanohana/nekodrop 展现爆发早期信号",
-      "summary": "当前 3.6k star，预测得分 0.43，预计 4 周内新增 78 star。Star 加速 18x，PR 活跃度上升 1.5x。",
-      "evidence": [
-        "Star 加速 18x",
-        "PR 活跃度上升 1.5x"
-      ],
-      "score": 0.43,
-      "stars": 3636,
-      "predicted_stars_4w": 78,
-      "url": "https://github.com/zheznanohana/nekodrop"
-    },
     {
       "type": "new_entry",
       "repo": "ibelick/skills",
       "title": "新发现：ibelick/skills 展现爆发早期信号",
-      "summary": "当前 3.2k star，预测得分 0.23，预计 4 周内新增 65 star。Star 加速 3.29x，Fork 加速 10x。",
+      "summary": "当前 3.3k star，预测得分 0.23，预计 4 周内新增 65 star。Star 加速 3.29x，Fork 加速 10x。",
       "evidence": [
         "Star 加速 3.29x",
         "Fork 加速 10x"
       ],
       "score": 0.23,
-      "stars": 3201,
+      "stars": 3272,
       "predicted_stars_4w": 65,
       "url": "https://github.com/ibelick/skills"
     },
     {
       "type": "new_entry",
-      "repo": "erkamyaman/unslop-anything",
-      "title": "新发现：erkamyaman/unslop-anything 展现爆发早期信号",
-      "summary": "当前 3.9k star，预测得分 0.20，预计 4 周内新增 59 star。PR 活跃度上升 4.67x。",
-      "evidence": [
-        "PR 活跃度上升 4.67x"
-      ],
-      "score": 0.2,
-      "stars": 3851,
-      "predicted_stars_4w": 59,
-      "url": "https://github.com/erkamyaman/unslop-anything"
-    },
-    {
-      "type": "new_entry",
       "repo": "xikhar/pixelcore",
       "title": "新发现：xikhar/pixelcore 展现爆发早期信号",
-      "summary": "当前 2.9k star，预测得分 0.17，预计 4 周内新增 94 star。Star 加速 5.14x。",
+      "summary": "当前 3.0k star，预测得分 0.17，预计 4 周内新增 94 star。Star 加速 5.14x。",
       "evidence": [
         "Star 加速 5.14x"
       ],
       "score": 0.17,
-      "stars": 2871,
+      "stars": 3021,
       "predicted_stars_4w": 94,
       "url": "https://github.com/xikhar/pixelcore"
     }
