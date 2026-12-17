@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "items": [
     {
       "type": "new_entry",
@@ -21,29 +21,15 @@
       "type": "new_entry",
       "repo": "zheznanohana/nekodrop",
       "title": "新发现：zheznanohana/nekodrop 展现爆发早期信号",
-      "summary": "当前 4.1k star，预测得分 0.23，预计 4 周内新增 52 star。Star 加速 2x，近 4 周发布 2 次。",
+      "summary": "当前 4.2k star，预测得分 0.24，预计 4 周内新增 56 star。Star 加速 2.17x，近 4 周发布 2 次。",
       "evidence": [
-        "Star 加速 2x",
+        "Star 加速 2.17x",
         "近 4 周发布 2 次"
       ],
-      "score": 0.23,
-      "stars": 4113,
-      "predicted_stars_4w": 52,
+      "score": 0.24,
+      "stars": 4213,
+      "predicted_stars_4w": 56,
       "url": "https://github.com/zheznanohana/nekodrop"
-    },
-    {
-      "type": "new_entry",
-      "repo": "ibelick/skills",
-      "title": "新发现：ibelick/skills 展现爆发早期信号",
-      "summary": "当前 3.4k star，预测得分 0.23，预计 4 周内新增 65 star。Star 加速 3.29x，Fork 加速 10x。",
-      "evidence": [
-        "Star 加速 3.29x",
-        "Fork 加速 10x"
-      ],
-      "score": 0.23,
-      "stars": 3426,
-      "predicted_stars_4w": 65,
-      "url": "https://github.com/ibelick/skills"
     }
   ]
 }
