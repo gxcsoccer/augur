@@ -1,21 +1,4 @@
 {
-  "date": "2026-12-20",
-  "items": [
-    {
-      "type": "new_entry",
-      "repo": "gamingwithhomie/larp",
-      "title": "新发现：gamingwithhomie/larp 展现爆发早期信号",
-      "summary": "当前 52 star，预测得分 0.30，预计 4 周内新增 104 star。Fork 加速 3x，Issue 活跃度上升 23x。",
-      "evidence": [
-        "Fork 加速 3x",
-        "Issue 活跃度上升 23x",
-        "PR 活跃度上升 6x",
-        "3 个因子同时加速"
-      ],
-      "score": 0.3,
-      "stars": 52,
-      "predicted_stars_4w": 104,
-      "url": "https://github.com/gamingwithhomie/larp"
-    }
-  ]
+  "date": "2026-12-21",
+  "items": []
 }
