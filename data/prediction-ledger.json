@@ -50057,6 +50057,64 @@
       "id": "pred_1797895850635_xy59",
       "status": "miss",
       "verifiedAt": "2026-12-21"
+    },
+    {
+      "createdAt": "2026-12-22",
+      "wave": "Voice AI / 实时多模态",
+      "predictedEruption": "2025-08-22",
+      "confidenceLower": "",
+      "confidenceUpper": "",
+      "signalStrength": "moderate",
+      "signalCount": 2,
+      "keySignals": [
+        "TEN-framework/ten-framework",
+        "resemble-ai/chatterbox"
+      ],
+      "params": {
+        "accelerationThreshold": 1.5,
+        "windowSize": 4,
+        "minBaseline": 3,
+        "layerWeight": 0.25,
+        "growthWeight": 0.25,
+        "usageWeight": 0.2,
+        "activityWeight": 0.15,
+        "signalBonusWeight": 0.15,
+        "compressionFactor": 0.6,
+        "biasCorrection": 0.5,
+        "recencyBoost": 0.5
+      },
+      "id": "pred_1797976319997_4cf7",
+      "status": "hit",
+      "verifiedAt": "2026-12-22"
+    },
+    {
+      "createdAt": "2026-12-22",
+      "wave": "Autonomous Commerce / AI Economy",
+      "predictedEruption": "2026-01-14",
+      "confidenceLower": "",
+      "confidenceUpper": "",
+      "signalStrength": "moderate",
+      "signalCount": 2,
+      "keySignals": [
+        "HKUDS/AI-Trader",
+        "alsk1992/CloddsBot"
+      ],
+      "params": {
+        "accelerationThreshold": 1.5,
+        "windowSize": 4,
+        "minBaseline": 3,
+        "layerWeight": 0.25,
+        "growthWeight": 0.25,
+        "usageWeight": 0.2,
+        "activityWeight": 0.15,
+        "signalBonusWeight": 0.15,
+        "compressionFactor": 0.6,
+        "biasCorrection": 0.5,
+        "recencyBoost": 0.5
+      },
+      "id": "pred_1797976320023_1kvy",
+      "status": "miss",
+      "verifiedAt": "2026-12-22"
     }
   ]
 }
