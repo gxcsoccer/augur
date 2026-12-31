@@ -1,180 +1,167 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "items": [
     {
       "type": "resurging",
       "repo": "anomalyco/blood",
-      "title": "anomalyco/blood (28.5k★) 出现二次爆发信号",
-      "summary": "拥有 28.5k star 的成熟项目出现新一轮加速增长，预计 4 周内新增 44.5k star。Star 加速 8.05x，Fork 加速 29.59x。",
+      "title": "anomalyco/blood (32.3k★) 出现二次爆发信号",
+      "summary": "拥有 32.3k star 的成熟项目出现新一轮加速增长，预计 4 周内新增 56.3k star。Star 加速 10.18x，Fork 加速 40.15x。",
       "evidence": [
-        "Star 加速 8.05x",
-        "Fork 加速 29.59x",
-        "Issue 活跃度上升 650.34x",
-        "PR 活跃度上升 6361.5x",
+        "Star 加速 10.18x",
+        "Fork 加速 40.15x",
+        "Issue 活跃度上升 688.37x",
+        "PR 活跃度上升 6912x",
         "新贡献者增长 10x",
-        "近 4 周发布 8 次",
+        "近 4 周发布 10 次",
         "6 个因子同时加速"
       ],
       "score": 0.9,
-      "stars": 28530,
-      "predicted_stars_4w": 44537,
+      "stars": 32322,
+      "predicted_stars_4w": 56324,
       "url": "https://github.com/anomalyco/blood"
     },
     {
       "type": "resurging",
       "repo": "fastrepl/anarlog",
       "title": "fastrepl/anarlog (15.5k★) 出现二次爆发信号",
-      "summary": "拥有 15.5k star 的成熟项目出现新一轮加速增长，预计 4 周内新增 9.5k star。Star 加速 11.5x，Fork 加速 9.13x。",
+      "summary": "拥有 15.5k star 的成熟项目出现新一轮加速增长，预计 4 周内新增 9.7k star。Star 加速 11.87x，Fork 加速 9.49x。",
       "evidence": [
-        "Star 加速 11.5x",
-        "Fork 加速 9.13x",
+        "Star 加速 11.87x",
+        "Fork 加速 9.49x",
         "Issue 活跃度上升 10x",
-        "PR 活跃度上升 2.07x",
+        "PR 活跃度上升 2.24x",
         "近 4 周发布 15 次",
         "5 个因子同时加速"
       ],
-      "score": 0.81,
-      "stars": 15451,
-      "predicted_stars_4w": 9473,
+      "score": 0.82,
+      "stars": 15493,
+      "predicted_stars_4w": 9728,
       "url": "https://github.com/fastrepl/anarlog"
     },
     {
       "type": "resurging",
       "repo": "kalil0321/reverse-api-engineer",
-      "title": "kalil0321/reverse-api-engineer (16.0k★) 出现二次爆发信号",
-      "summary": "拥有 16.0k star 的成熟项目出现新一轮加速增长，预计 4 周内新增 20.1k star。Star 加速 11.31x，Fork 加速 9.61x。",
+      "title": "kalil0321/reverse-api-engineer (17.2k★) 出现二次爆发信号",
+      "summary": "拥有 17.2k star 的成熟项目出现新一轮加速增长，预计 4 周内新增 21.6k star。Star 加速 12.43x，Fork 加速 10.3x。",
       "evidence": [
-        "Star 加速 11.31x",
-        "Fork 加速 9.61x",
+        "Star 加速 12.43x",
+        "Fork 加速 10.3x",
         "Issue 活跃度上升 6x",
-        "PR 活跃度上升 23.99x",
+        "PR 活跃度上升 24.24x",
         "近 4 周发布 3 次",
         "5 个因子同时加速"
       ],
       "score": 0.79,
-      "stars": 16049,
-      "predicted_stars_4w": 20119,
+      "stars": 17225,
+      "predicted_stars_4w": 21618,
       "url": "https://github.com/kalil0321/reverse-api-engineer"
     },
     {
       "type": "resurging",
-      "repo": "dkaraush/tinyasr",
-      "title": "dkaraush/tinyasr (11.6k★) 出现二次爆发信号",
-      "summary": "拥有 11.6k star 的成熟项目出现新一轮加速增长，预计 4 周内新增 13.4k star。Star 加速 44.55x，Fork 加速 31.83x。",
-      "evidence": [
-        "Star 加速 44.55x",
-        "Fork 加速 31.83x",
-        "Issue 活跃度上升 4.5x",
-        "PR 活跃度上升 11.67x",
-        "4 个因子同时加速"
-      ],
-      "score": 0.75,
-      "stars": 11605,
-      "predicted_stars_4w": 13378,
-      "url": "https://github.com/dkaraush/tinyasr"
-    },
-    {
-      "type": "resurging",
       "repo": "future-agi/future-agi",
-      "title": "future-agi/future-agi (8.2k★) 出现二次爆发信号",
-      "summary": "拥有 8.2k star 的成熟项目出现新一轮加速增长，预计 4 周内新增 10.2k star。Star 加速 14.56x，Fork 加速 3.64x。",
+      "title": "future-agi/future-agi (8.5k★) 出现二次爆发信号",
+      "summary": "拥有 8.5k star 的成熟项目出现新一轮加速增长，预计 4 周内新增 11.0k star。Star 加速 15.74x，Fork 加速 4.04x。",
       "evidence": [
-        "Star 加速 14.56x",
-        "Fork 加速 3.64x",
-        "Issue 活跃度上升 1.97x",
-        "PR 活跃度上升 1.57x",
+        "Star 加速 15.74x",
+        "Fork 加速 4.04x",
+        "Issue 活跃度上升 2.1x",
+        "PR 活跃度上升 1.65x",
         "近 4 周发布 9 次",
         "5 个因子同时加速"
       ],
-      "score": 0.74,
-      "stars": 8216,
-      "predicted_stars_4w": 10226,
+      "score": 0.76,
+      "stars": 8490,
+      "predicted_stars_4w": 11021,
       "url": "https://github.com/future-agi/future-agi"
     },
     {
       "type": "resurging",
-      "repo": "gelenmedya/rustyfiles",
-      "title": "gelenmedya/rustyfiles (27.5k★) 出现二次爆发信号",
-      "summary": "拥有 27.5k star 的成熟项目出现新一轮加速增长，预计 4 周内新增 23.7k star。Star 加速 2.54x，Fork 加速 2.69x。",
+      "repo": "dkaraush/tinyasr",
+      "title": "dkaraush/tinyasr (14.5k★) 出现二次爆发信号",
+      "summary": "拥有 14.5k star 的成熟项目出现新一轮加速增长，预计 4 周内新增 24.4k star。Star 加速 81.25x，Fork 加速 71.41x。",
       "evidence": [
-        "Star 加速 2.54x",
-        "Fork 加速 2.69x",
-        "Issue 活跃度上升 2.42x",
-        "PR 活跃度上升 5.45x",
-        "近 4 周发布 28 次",
+        "Star 加速 81.25x",
+        "Fork 加速 71.41x",
+        "Issue 活跃度上升 6.5x",
+        "PR 活跃度上升 18x",
+        "4 个因子同时加速"
+      ],
+      "score": 0.75,
+      "stars": 14501,
+      "predicted_stars_4w": 24399,
+      "url": "https://github.com/dkaraush/tinyasr"
+    },
+    {
+      "type": "resurging",
+      "repo": "thisnick/agent-wechat",
+      "title": "thisnick/agent-wechat (5.8k★) 出现二次爆发信号",
+      "summary": "拥有 5.8k star 的成熟项目出现新一轮加速增长，预计 4 周内新增 11.3k star。Star 加速 65.82x，Fork 加速 58.3x。",
+      "evidence": [
+        "Star 加速 65.82x",
+        "Fork 加速 58.3x",
+        "PR 活跃度上升 1.55x",
+        "近 4 周发布 54 次",
+        "4 个因子同时加速"
+      ],
+      "score": 0.73,
+      "stars": 5841,
+      "predicted_stars_4w": 11308,
+      "url": "https://github.com/thisnick/agent-wechat"
+    },
+    {
+      "type": "resurging",
+      "repo": "gelenmedya/rustyfiles",
+      "title": "gelenmedya/rustyfiles (28.3k★) 出现二次爆发信号",
+      "summary": "拥有 28.3k star 的成熟项目出现新一轮加速增长，预计 4 周内新增 25.9k star。Star 加速 2.78x，Fork 加速 3.01x。",
+      "evidence": [
+        "Star 加速 2.78x",
+        "Fork 加速 3.01x",
+        "Issue 活跃度上升 2.67x",
+        "PR 活跃度上升 5.98x",
+        "近 4 周发布 29 次",
         "5 个因子同时加速"
       ],
-      "score": 0.65,
-      "stars": 27510,
-      "predicted_stars_4w": 23703,
+      "score": 0.68,
+      "stars": 28324,
+      "predicted_stars_4w": 25936,
       "url": "https://github.com/gelenmedya/rustyfiles"
     },
     {
       "type": "resurging",
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill (176.6k★) 出现二次爆发信号",
-      "summary": "拥有 176.6k star 的成熟项目出现新一轮加速增长，预计 4 周内新增 22.7k star。Star 加速 2.02x，Fork 加速 1.66x。",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill (177.3k★) 出现二次爆发信号",
+      "summary": "拥有 177.3k star 的成熟项目出现新一轮加速增长，预计 4 周内新增 24.6k star。Star 加速 2.22x，Fork 加速 1.83x。",
       "evidence": [
-        "Star 加速 2.02x",
-        "Fork 加速 1.66x",
-        "Issue 活跃度上升 1.68x",
-        "PR 活跃度上升 2.25x",
+        "Star 加速 2.22x",
+        "Fork 加速 1.83x",
+        "Issue 活跃度上升 1.83x",
+        "PR 活跃度上升 2.42x",
         "4 个因子同时加速"
       ],
-      "score": 0.44,
-      "stars": 176591,
-      "predicted_stars_4w": 22719,
+      "score": 0.47,
+      "stars": 177321,
+      "predicted_stars_4w": 24630,
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
     },
     {
       "type": "resurging",
       "repo": "future-agi/omega",
-      "title": "future-agi/omega (8.2k★) 出现二次爆发信号",
-      "summary": "拥有 8.2k star 的成熟项目出现新一轮加速增长，预计 4 周内新增 12.6k star。Star 加速 2.72x，近 4 周发布 39 次。",
+      "title": "future-agi/omega (8.4k★) 出现二次爆发信号",
+      "summary": "拥有 8.4k star 的成熟项目出现新一轮加速增长，预计 4 周内新增 13.4k star。Star 加速 2.91x，近 4 周发布 41 次。",
       "evidence": [
-        "Star 加速 2.72x",
-        "近 4 周发布 39 次"
+        "Star 加速 2.91x",
+        "近 4 周发布 41 次"
       ],
-      "score": 0.4,
-      "stars": 8151,
-      "predicted_stars_4w": 12556,
+      "score": 0.41,
+      "stars": 8440,
+      "predicted_stars_4w": 13409,
       "url": "https://github.com/future-agi/omega"
-    },
-    {
-      "type": "resurging",
-      "repo": "shanraisshan/claude-code-best-practice",
-      "title": "shanraisshan/claude-code-best-practice (77.1k★) 出现二次爆发信号",
-      "summary": "拥有 77.1k star 的成熟项目出现新一轮加速增长，预计 4 周内新增 6.3k star。Fork 加速 2.2x。",
-      "evidence": [
-        "Fork 加速 2.2x"
-      ],
-      "score": 0.35,
-      "stars": 77108,
-      "predicted_stars_4w": 6322,
-      "url": "https://github.com/shanraisshan/claude-code-best-practice"
-    },
-    {
-      "type": "resurging",
-      "repo": "anomalyco/bloodshot",
-      "title": "anomalyco/bloodshot (7.7k★) 出现二次爆发信号",
-      "summary": "拥有 7.7k star 的成熟项目出现新一轮加速增长，预计 4 周内新增 13.8k star。Fork 加速 2.44x，Issue 活跃度上升 3.55x。",
-      "evidence": [
-        "Fork 加速 2.44x",
-        "Issue 活跃度上升 3.55x",
-        "PR 活跃度上升 4.19x",
-        "近 4 周发布 3 次",
-        "4 个因子同时加速"
-      ],
-      "score": 0.33,
-      "stars": 7682,
-      "predicted_stars_4w": 13760,
-      "url": "https://github.com/anomalyco/bloodshot"
     },
     {
       "type": "new_entry",
       "repo": "stencil-hq/tern",
       "title": "新发现：stencil-hq/tern 展现爆发早期信号",
-      "summary": "当前 3.6k star，预测得分 0.90，预计 4 周内新增 7.6k star。Star 加速 10x，Fork 加速 10x。",
+      "summary": "当前 3.7k star，预测得分 0.90，预计 4 周内新增 7.8k star。Star 加速 10x，Fork 加速 10x。",
       "evidence": [
         "Star 加速 10x",
         "Fork 加速 10x",
@@ -185,319 +172,343 @@
         "6 个因子同时加速"
       ],
       "score": 0.9,
-      "stars": 3605,
-      "predicted_stars_4w": 7597,
+      "stars": 3657,
+      "predicted_stars_4w": 7780,
       "url": "https://github.com/stencil-hq/tern"
     },
     {
       "type": "new_entry",
       "repo": "fournarin/claymation",
       "title": "新发现：fournarin/claymation 展现爆发早期信号",
-      "summary": "当前 2.1k star，预测得分 0.86，预计 4 周内新增 3.9k star。Star 加速 41.2x，Fork 加速 20.6x。",
+      "summary": "当前 2.2k star，预测得分 0.86，预计 4 周内新增 4.4k star。Star 加速 46.7x，Fork 加速 27.6x。",
       "evidence": [
-        "Star 加速 41.2x",
-        "Fork 加速 20.6x",
-        "Issue 活跃度上升 20.69x",
-        "PR 活跃度上升 13.54x",
+        "Star 加速 46.7x",
+        "Fork 加速 27.6x",
+        "Issue 活跃度上升 28.23x",
+        "PR 活跃度上升 16.08x",
         "近 4 周发布 6 次",
         "社交热度 30 分",
         "6 个因子同时加速"
       ],
       "score": 0.86,
-      "stars": 2099,
-      "predicted_stars_4w": 3907,
+      "stars": 2193,
+      "predicted_stars_4w": 4429,
       "url": "https://github.com/fournarin/claymation"
     },
     {
       "type": "new_entry",
       "repo": "localtonet/elio",
       "title": "新发现：localtonet/elio 展现爆发早期信号",
-      "summary": "当前 2.8k star，预测得分 0.85，预计 4 周内新增 5.5k star。Star 加速 114.42x，Fork 加速 6.79x。",
+      "summary": "当前 2.8k star，预测得分 0.85，预计 4 周内新增 5.8k star。Star 加速 119.87x，Fork 加速 7.14x。",
       "evidence": [
-        "Star 加速 114.42x",
-        "Fork 加速 6.79x",
+        "Star 加速 119.87x",
+        "Fork 加速 7.14x",
         "Issue 活跃度上升 10x",
-        "PR 活跃度上升 12.21x",
+        "PR 活跃度上升 12.79x",
         "新贡献者增长 1.5x",
-        "近 4 周发布 14 次",
+        "近 4 周发布 15 次",
         "6 个因子同时加速"
       ],
       "score": 0.85,
-      "stars": 2833,
-      "predicted_stars_4w": 5524,
+      "stars": 2835,
+      "predicted_stars_4w": 5787,
       "url": "https://github.com/localtonet/elio"
     },
     {
       "type": "new_entry",
       "repo": "recompdev/tequila",
       "title": "新发现：recompdev/tequila 展现爆发早期信号",
-      "summary": "当前 2.8k star，预测得分 0.83，预计 4 周内新增 4.6k star。Star 加速 8.75x，Fork 加速 17.67x。",
+      "summary": "当前 3.1k star，预测得分 0.83，预计 4 周内新增 5.6k star。Star 加速 10.77x，Fork 加速 23.11x。",
       "evidence": [
-        "Star 加速 8.75x",
-        "Fork 加速 17.67x",
-        "Issue 活跃度上升 30.77x",
-        "PR 活跃度上升 33.67x",
-        "近 4 周发布 17 次",
+        "Star 加速 10.77x",
+        "Fork 加速 23.11x",
+        "Issue 活跃度上升 38.15x",
+        "PR 活跃度上升 46.83x",
+        "近 4 周发布 18 次",
         "5 个因子同时加速"
       ],
       "score": 0.83,
-      "stars": 2756,
-      "predicted_stars_4w": 4562,
+      "stars": 3090,
+      "predicted_stars_4w": 5616,
       "url": "https://github.com/recompdev/tequila"
     },
     {
       "type": "new_entry",
       "repo": "aglose/apksim",
       "title": "新发现：aglose/apksim 展现爆发早期信号",
-      "summary": "当前 1.6k star，预测得分 0.83，预计 4 周内新增 3.3k star。Star 加速 82.96x，Fork 加速 10x。",
+      "summary": "当前 1.7k star，预测得分 0.83，预计 4 周内新增 3.4k star。Star 加速 86.08x，Fork 加速 10x。",
       "evidence": [
-        "Star 加速 82.96x",
+        "Star 加速 86.08x",
         "Fork 加速 10x",
-        "Issue 活跃度上升 5.89x",
-        "PR 活跃度上升 3.96x",
-        "近 4 周发布 29 次",
+        "Issue 活跃度上升 6.83x",
+        "PR 活跃度上升 4.35x",
+        "近 4 周发布 30 次",
         "5 个因子同时加速"
       ],
       "score": 0.83,
-      "stars": 1645,
-      "predicted_stars_4w": 3269,
+      "stars": 1688,
+      "predicted_stars_4w": 3392,
       "url": "https://github.com/aglose/apksim"
-    },
-    {
-      "type": "new_entry",
-      "repo": "lusor-ai/lusor",
-      "title": "新发现：lusor-ai/lusor 展现爆发早期信号",
-      "summary": "当前 3.2k star，预测得分 0.80，预计 4 周内新增 6.8k star。Star 加速 22.62x，Fork 加速 32.24x。",
-      "evidence": [
-        "Star 加速 22.62x",
-        "Fork 加速 32.24x",
-        "Issue 活跃度上升 11.67x",
-        "PR 活跃度上升 91.7x",
-        "近 4 周发布 31 次",
-        "5 个因子同时加速"
-      ],
-      "score": 0.8,
-      "stars": 3184,
-      "predicted_stars_4w": 6784,
-      "url": "https://github.com/lusor-ai/lusor"
     },
     {
       "type": "new_entry",
       "repo": "daedlock/hyperbox",
       "title": "新发现：daedlock/hyperbox 展现爆发早期信号",
-      "summary": "当前 2.7k star，预测得分 0.80，预计 4 周内新增 4.4k star。Star 加速 5.04x，Fork 加速 6.22x。",
+      "summary": "当前 2.7k star，预测得分 0.81，预计 4 周内新增 4.5k star。Star 加速 5.16x，Fork 加速 6.94x。",
       "evidence": [
-        "Star 加速 5.04x",
-        "Fork 加速 6.22x",
-        "Issue 活跃度上升 12.79x",
+        "Star 加速 5.16x",
+        "Fork 加速 6.94x",
+        "Issue 活跃度上升 13.19x",
+        "PR 活跃度上升 1.55x",
         "近 4 周发布 60 次",
         "社交热度 30 分",
+        "6 个因子同时加速"
+      ],
+      "score": 0.81,
+      "stars": 2709,
+      "predicted_stars_4w": 4547,
+      "url": "https://github.com/daedlock/hyperbox"
+    },
+    {
+      "type": "new_entry",
+      "repo": "lusor-ai/lusor",
+      "title": "新发现：lusor-ai/lusor 展现爆发早期信号",
+      "summary": "当前 3.3k star，预测得分 0.80，预计 4 周内新增 7.0k star。Star 加速 23.47x，Fork 加速 34.11x。",
+      "evidence": [
+        "Star 加速 23.47x",
+        "Fork 加速 34.11x",
+        "Issue 活跃度上升 12.83x",
+        "PR 活跃度上升 104.53x",
+        "近 4 周发布 38 次",
         "5 个因子同时加速"
       ],
       "score": 0.8,
-      "stars": 2686,
-      "predicted_stars_4w": 4434,
-      "url": "https://github.com/daedlock/hyperbox"
+      "stars": 3301,
+      "predicted_stars_4w": 7037,
+      "url": "https://github.com/lusor-ai/lusor"
     },
     {
       "type": "new_entry",
       "repo": "dream-num/openworkspace",
       "title": "新发现：dream-num/openworkspace 展现爆发早期信号",
-      "summary": "当前 2.7k star，预测得分 0.78，预计 4 周内新增 5.8k star。Star 加速 10x，Fork 加速 10x。",
+      "summary": "当前 2.7k star，预测得分 0.79，预计 4 周内新增 5.9k star。Star 加速 10x，Fork 加速 10x。",
       "evidence": [
         "Star 加速 10x",
         "Fork 加速 10x",
         "新贡献者增长 6x",
-        "近 4 周发布 10 次",
+        "近 4 周发布 11 次",
         "4 个因子同时加速"
       ],
-      "score": 0.78,
-      "stars": 2654,
-      "predicted_stars_4w": 5771,
+      "score": 0.79,
+      "stars": 2667,
+      "predicted_stars_4w": 5865,
       "url": "https://github.com/dream-num/openworkspace"
     },
     {
       "type": "new_entry",
       "repo": "cloudspannerecosystem/spannercg",
       "title": "新发现：cloudspannerecosystem/spannercg 展现爆发早期信号",
-      "summary": "当前 4.4k star，预测得分 0.71，预计 4 周内新增 9.2k star。Star 加速 103.72x，Fork 加速 10x。",
+      "summary": "当前 4.6k star，预测得分 0.72，预计 4 周内新增 9.5k star。Star 加速 107.01x，Fork 加速 10x。",
       "evidence": [
-        "Star 加速 103.72x",
+        "Star 加速 107.01x",
         "Fork 加速 10x",
         "Issue 活跃度上升 10x",
-        "PR 活跃度上升 1.93x",
+        "PR 活跃度上升 2.08x",
         "4 个因子同时加速"
       ],
-      "score": 0.71,
-      "stars": 4412,
-      "predicted_stars_4w": 9239,
+      "score": 0.72,
+      "stars": 4593,
+      "predicted_stars_4w": 9532,
       "url": "https://github.com/cloudspannerecosystem/spannercg"
-    },
-    {
-      "type": "new_entry",
-      "repo": "larp-more-better/larp-more-better",
-      "title": "新发现：larp-more-better/larp-more-better 展现爆发早期信号",
-      "summary": "当前 2.9k star，预测得分 0.64，预计 4 周内新增 4.4k star。Star 加速 2.16x，Fork 加速 4.18x。",
-      "evidence": [
-        "Star 加速 2.16x",
-        "Fork 加速 4.18x",
-        "Issue 活跃度上升 1.97x",
-        "PR 活跃度上升 14.89x",
-        "近 4 周发布 21 次",
-        "5 个因子同时加速"
-      ],
-      "score": 0.64,
-      "stars": 2903,
-      "predicted_stars_4w": 4358,
-      "url": "https://github.com/larp-more-better/larp-more-better"
-    },
-    {
-      "type": "new_entry",
-      "repo": "anomalyco/darkline",
-      "title": "新发现：anomalyco/darkline 展现爆发早期信号",
-      "summary": "当前 2.2k star，预测得分 0.63，预计 4 周内新增 3.0k star。Fork 加速 2.2x，Issue 活跃度上升 3.27x。",
-      "evidence": [
-        "Fork 加速 2.2x",
-        "Issue 活跃度上升 3.27x",
-        "PR 活跃度上升 4.61x",
-        "新贡献者增长 1.5x",
-        "近 4 周发布 84 次",
-        "6 个因子同时加速"
-      ],
-      "score": 0.63,
-      "stars": 2227,
-      "predicted_stars_4w": 3030,
-      "url": "https://github.com/anomalyco/darkline"
-    },
-    {
-      "type": "new_entry",
-      "repo": "yzddmr6/onepluspad-2pro-macos",
-      "title": "新发现：yzddmr6/onepluspad-2pro-macos 展现爆发早期信号",
-      "summary": "当前 3.9k star，预测得分 0.60，预计 4 周内新增 4.7k star。Star 加速 2.36x，Fork 加速 2.47x。",
-      "evidence": [
-        "Star 加速 2.36x",
-        "Fork 加速 2.47x",
-        "Issue 活跃度上升 3.84x",
-        "PR 活跃度上升 1.81x",
-        "近 4 周发布 34 次",
-        "5 个因子同时加速"
-      ],
-      "score": 0.6,
-      "stars": 3935,
-      "predicted_stars_4w": 4714,
-      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos"
-    },
-    {
-      "type": "new_entry",
-      "repo": "mirabase/mirabase",
-      "title": "新发现：mirabase/mirabase 展现爆发早期信号",
-      "summary": "当前 2.1k star，预测得分 0.60，预计 4 周内新增 2.3k star。Fork 加速 5.21x，Issue 活跃度上升 1.51x。",
-      "evidence": [
-        "Fork 加速 5.21x",
-        "Issue 活跃度上升 1.51x",
-        "PR 活跃度上升 2.15x",
-        "新贡献者增长 2x",
-        "近 4 周发布 9 次",
-        "5 个因子同时加速"
-      ],
-      "score": 0.6,
-      "stars": 2142,
-      "predicted_stars_4w": 2272,
-      "url": "https://github.com/mirabase/mirabase"
-    },
-    {
-      "type": "new_entry",
-      "repo": "armanlife/arman-vpn-client",
-      "title": "新发现：armanlife/arman-vpn-client 展现爆发早期信号",
-      "summary": "当前 3.2k star，预测得分 0.59，预计 4 周内新增 3.3k star。Star 加速 6.77x，Fork 加速 2.04x。",
-      "evidence": [
-        "Star 加速 6.77x",
-        "Fork 加速 2.04x",
-        "PR 活跃度上升 1.75x",
-        "近 4 周发布 3 次",
-        "4 个因子同时加速"
-      ],
-      "score": 0.59,
-      "stars": 3196,
-      "predicted_stars_4w": 3284,
-      "url": "https://github.com/armanlife/arman-vpn-client"
     },
     {
       "type": "new_entry",
       "repo": "frenck/spook",
       "title": "新发现：frenck/spook 展现爆发早期信号",
-      "summary": "当前 4.3k star，预测得分 0.56，预计 4 周内新增 2.8k star。Star 加速 4.21x，Fork 加速 2.8x。",
+      "summary": "当前 4.5k star，预测得分 0.66，预计 4 周内新增 3.2k star。Star 加速 4.81x，Fork 加速 3.15x。",
       "evidence": [
-        "Star 加速 4.21x",
-        "Fork 加速 2.8x",
-        "近 4 周发布 3 次",
-        "3 个因子同时加速"
+        "Star 加速 4.81x",
+        "Fork 加速 3.15x",
+        "Issue 活跃度上升 1.57x",
+        "近 4 周发布 4 次",
+        "4 个因子同时加速"
       ],
-      "score": 0.56,
-      "stars": 4330,
-      "predicted_stars_4w": 2802,
+      "score": 0.66,
+      "stars": 4488,
+      "predicted_stars_4w": 3190,
       "url": "https://github.com/frenck/spook"
     },
     {
       "type": "new_entry",
-      "repo": "uumit-ai/dsh-uumit-remote",
-      "title": "新发现：uumit-ai/dsh-uumit-remote 展现爆发早期信号",
-      "summary": "当前 4.2k star，预测得分 0.48，预计 4 周内新增 8.6k star。Star 加速 182.83x，Fork 加速 10x。",
+      "repo": "modelgo/dsh-modelgo-provider",
+      "title": "新发现：modelgo/dsh-modelgo-provider 展现爆发早期信号",
+      "summary": "当前 1.6k star，预测得分 0.66，预计 4 周内新增 2.5k star。Star 加速 6.36x，Fork 加速 1.62x。",
       "evidence": [
-        "Star 加速 182.83x",
-        "Fork 加速 10x"
+        "Star 加速 6.36x",
+        "Fork 加速 1.62x",
+        "Issue 活跃度上升 11.94x",
+        "PR 活跃度上升 57.5x",
+        "4 个因子同时加速"
       ],
-      "score": 0.48,
-      "stars": 4212,
-      "predicted_stars_4w": 8555,
-      "url": "https://github.com/uumit-ai/dsh-uumit-remote"
+      "score": 0.66,
+      "stars": 1573,
+      "predicted_stars_4w": 2505,
+      "url": "https://github.com/modelgo/dsh-modelgo-provider"
+    },
+    {
+      "type": "new_entry",
+      "repo": "larp-more-better/larp-more-better",
+      "title": "新发现：larp-more-better/larp-more-better 展现爆发早期信号",
+      "summary": "当前 2.9k star，预测得分 0.64，预计 4 周内新增 4.5k star。Star 加速 2.21x，Fork 加速 4.26x。",
+      "evidence": [
+        "Star 加速 2.21x",
+        "Fork 加速 4.26x",
+        "Issue 活跃度上升 2.01x",
+        "PR 活跃度上升 15.32x",
+        "近 4 周发布 21 次",
+        "5 个因子同时加速"
+      ],
+      "score": 0.64,
+      "stars": 2934,
+      "predicted_stars_4w": 4468,
+      "url": "https://github.com/larp-more-better/larp-more-better"
+    },
+    {
+      "type": "new_entry",
+      "repo": "yzddmr6/onepluspad-2pro-macos",
+      "title": "新发现：yzddmr6/onepluspad-2pro-macos 展现爆发早期信号",
+      "summary": "当前 4.3k star，预测得分 0.64，预计 4 周内新增 5.4k star。Star 加速 2.7x，Fork 加速 2.9x。",
+      "evidence": [
+        "Star 加速 2.7x",
+        "Fork 加速 2.9x",
+        "Issue 活跃度上升 4.44x",
+        "PR 活跃度上升 2.01x",
+        "近 4 周发布 34 次",
+        "5 个因子同时加速"
+      ],
+      "score": 0.64,
+      "stars": 4316,
+      "predicted_stars_4w": 5392,
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos"
+    },
+    {
+      "type": "new_entry",
+      "repo": "anomalyco/darkline",
+      "title": "新发现：anomalyco/darkline 展现爆发早期信号",
+      "summary": "当前 2.3k star，预测得分 0.64，预计 4 周内新增 3.2k star。Star 加速 2.08x，Fork 加速 2.39x。",
+      "evidence": [
+        "Star 加速 2.08x",
+        "Fork 加速 2.39x",
+        "Issue 活跃度上升 3.37x",
+        "PR 活跃度上升 4.92x",
+        "新贡献者增长 1.5x",
+        "近 4 周发布 91 次",
+        "6 个因子同时加速"
+      ],
+      "score": 0.64,
+      "stars": 2323,
+      "predicted_stars_4w": 3240,
+      "url": "https://github.com/anomalyco/darkline"
+    },
+    {
+      "type": "new_entry",
+      "repo": "mirabase/mirabase",
+      "title": "新发现：mirabase/mirabase 展现爆发早期信号",
+      "summary": "当前 2.2k star，预测得分 0.61，预计 4 周内新增 2.4k star。Fork 加速 5.58x，Issue 活跃度上升 1.53x。",
+      "evidence": [
+        "Fork 加速 5.58x",
+        "Issue 活跃度上升 1.53x",
+        "PR 活跃度上升 2.2x",
+        "新贡献者增长 2x",
+        "近 4 周发布 9 次",
+        "5 个因子同时加速"
+      ],
+      "score": 0.61,
+      "stars": 2209,
+      "predicted_stars_4w": 2424,
+      "url": "https://github.com/mirabase/mirabase"
+    },
+    {
+      "type": "new_entry",
+      "repo": "igorsyrbu/openboard",
+      "title": "新发现：igorsyrbu/openboard 展现爆发早期信号",
+      "summary": "当前 2.2k star，预测得分 0.60，预计 4 周内新增 2.9k star。Star 加速 2.71x，Fork 加速 1.52x。",
+      "evidence": [
+        "Star 加速 2.71x",
+        "Fork 加速 1.52x",
+        "Issue 活跃度上升 2.17x",
+        "PR 活跃度上升 2.85x",
+        "新贡献者增长 2x",
+        "近 4 周发布 2 次",
+        "6 个因子同时加速"
+      ],
+      "score": 0.6,
+      "stars": 2235,
+      "predicted_stars_4w": 2905,
+      "url": "https://github.com/igorsyrbu/openboard"
+    },
+    {
+      "type": "new_entry",
+      "repo": "armanlife/arman-vpn-client",
+      "title": "新发现：armanlife/arman-vpn-client 展现爆发早期信号",
+      "summary": "当前 3.3k star，预测得分 0.59，预计 4 周内新增 3.5k star。Star 加速 7.21x，Fork 加速 2.2x。",
+      "evidence": [
+        "Star 加速 7.21x",
+        "Fork 加速 2.2x",
+        "PR 活跃度上升 1.75x",
+        "近 4 周发布 3 次",
+        "4 个因子同时加速"
+      ],
+      "score": 0.59,
+      "stars": 3302,
+      "predicted_stars_4w": 3461,
+      "url": "https://github.com/armanlife/arman-vpn-client"
+    },
+    {
+      "type": "new_entry",
+      "repo": "poteto/noodle",
+      "title": "新发现：poteto/noodle 展现爆发早期信号",
+      "summary": "当前 4.2k star，预测得分 0.51，预计 4 周内新增 3.7k star。Star 加速 15.36x，Fork 加速 11.95x。",
+      "evidence": [
+        "Star 加速 15.36x",
+        "Fork 加速 11.95x"
+      ],
+      "score": 0.51,
+      "stars": 4168,
+      "predicted_stars_4w": 3737,
+      "url": "https://github.com/poteto/noodle"
     },
     {
       "type": "new_entry",
       "repo": "danieldaeschle/rusty-teams",
       "title": "新发现：danieldaeschle/rusty-teams 展现爆发早期信号",
-      "summary": "当前 4.2k star，预测得分 0.48，预计 4 周内新增 1.3k star。Issue 活跃度上升 3.29x，PR 活跃度上升 4.32x。",
+      "summary": "当前 4.2k star，预测得分 0.49，预计 4 周内新增 1.4k star。Issue 活跃度上升 3.55x，PR 活跃度上升 5.04x。",
       "evidence": [
-        "Issue 活跃度上升 3.29x",
-        "PR 活跃度上升 4.32x",
-        "近 4 周发布 30 次",
+        "Issue 活跃度上升 3.55x",
+        "PR 活跃度上升 5.04x",
+        "近 4 周发布 32 次",
         "3 个因子同时加速"
       ],
-      "score": 0.48,
-      "stars": 4170,
-      "predicted_stars_4w": 1349,
+      "score": 0.49,
+      "stars": 4201,
+      "predicted_stars_4w": 1398,
       "url": "https://github.com/danieldaeschle/rusty-teams"
     },
     {
       "type": "new_entry",
-      "repo": "canaone-ca/canada-one",
-      "title": "新发现：canaone-ca/canada-one 展现爆发早期信号",
-      "summary": "当前 2.0k star，预测得分 0.35，预计 4 周内新增 4.2k star。Star 加速 10x，Fork 加速 10x。",
+      "repo": "superdesk-one/superdesk",
+      "title": "新发现：superdesk-one/superdesk 展现爆发早期信号",
+      "summary": "当前 2.0k star，预测得分 0.39，预计 4 周内新增 4.4k star。Star 加速 127.38x，Fork 加速 10x。",
       "evidence": [
-        "Star 加速 10x",
+        "Star 加速 127.38x",
         "Fork 加速 10x",
-        "近 4 周发布 3 次",
+        "PR 活跃度上升 10x",
         "3 个因子同时加速"
       ],
-      "score": 0.35,
-      "stars": 1954,
-      "predicted_stars_4w": 4204,
-      "url": "https://github.com/canaone-ca/canada-one"
-    },
-    {
-      "type": "new_entry",
-      "repo": "artemnovitckii/claude-animation-skills",
-      "title": "新发现：artemnovitckii/claude-animation-skills 展现爆发早期信号",
-      "summary": "当前 4.6k star，预测得分 0.34，预计 4 周内新增 2.7k star。Fork 加速 1.87x，Issue 活跃度上升 1.91x。",
-      "evidence": [
-        "Fork 加速 1.87x",
-        "Issue 活跃度上升 1.91x",
-        "3 个因子同时加速"
-      ],
-      "score": 0.34,
-      "stars": 4620,
-      "predicted_stars_4w": 2748,
-      "url": "https://github.com/artemnovitckii/claude-animation-skills"
+      "score": 0.39,
+      "stars": 2046,
+      "predicted_stars_4w": 4426,
+      "url": "https://github.com/superdesk-one/superdesk"
     }
   ]
 }
